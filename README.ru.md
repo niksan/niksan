@@ -1,7 +1,7 @@
 ![Александр Никулин · NikSan · Локальные LLM, CUDA и веб-разработка](assets/terminal.svg)
 
 <p align="center">
-  <strong><a href="https://github.com/niksan/Gagarin">Gagarin (закрытый)</a></strong> &nbsp; · &nbsp;
+  <strong><a href="https://github.com/niksan/Gagarin">Gagarin</a></strong> &nbsp; · &nbsp;
   <strong><a href="https://niksan.ru/">niksan.ru</a></strong> &nbsp; · &nbsp;
   <strong><a href="https://t.me/niksan_dev">Telegram · саня_пишет</a></strong> &nbsp; · &nbsp;
   <strong><a href="https://www.youtube.com/@niksan_ru">YouTube</a></strong> &nbsp; · &nbsp;
