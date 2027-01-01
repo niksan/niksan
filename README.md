@@ -1,26 +1,28 @@
-![Александр Никулин · NikSan · Локальные LLM, CUDA и веб-разработка](assets/terminal.svg)
+![Aleksandr Nikulin · NikSan · Local LLMs, CUDA and web development](assets/terminal-en.svg)
 
 <p align="center">
   <strong><a href="https://niksan.ru/">niksan.ru</a></strong> &nbsp; · &nbsp;
-  <strong><a href="https://t.me/niksan_dev">Telegram · саня_пишет</a></strong> &nbsp; · &nbsp;
+  <strong><a href="https://t.me/niksan_dev">Telegram</a></strong> &nbsp; · &nbsp;
   <strong><a href="https://www.youtube.com/@niksan_ru">YouTube</a></strong> &nbsp; · &nbsp;
-  <a href="https://github.com/niksan/niksan/blob/main/README.en.md">English</a>
+  <a href="https://github.com/niksan/niksan/blob/main/README.ru.md">Русский</a>
 </p>
 
-Привет, я Саня. Делаю [веб-сервисы, ботов и интеграции](https://niksan.ru/portfolio/). А ещё мне интересно, сколько можно выжать из одной **RTX 3090 с 24 ГБ памяти**, если разобраться, куда уходит время на каждом токене.
+Hi, I’m Aleksandr. I build [web apps, bots and integrations](https://niksan.ru/portfolio/) at NikSan. I also like finding out how far I can push a single **RTX 3090 with 24 GB of VRAM**.
 
 ## Gagarin
 
-Разрабатываю движок для локального запуска языковых моделей. На своей 3090 уже запускаю через него Qwen4, Muse Glimmer 1.5 и Mistral 5 NemoChonk Nano.
+I’m building **Gagarin**, a local inference engine for Qwen4, Muse Glimmer 1.5 and Mistral 5 NemoChonk Nano.
 
-Для Muse добавил кеш токенов. Теперь можно задать десять вопросов по одному длинному документу, а разбить его на токены придётся всего один раз.
+To speed up follow-up questions, I added a token cache for Muse. You can ask ten questions about a long document, and the engine only has to tokenize it once.
 
-Проверяю изменения на задачах по Python и длинных диалогах из LongBench v2. Замеряю время до первого токена и скорость генерации, а потом сверяю ответы.
+I test changes on Python problems and long conversations from LongBench v2. I measure time to first token and generation speed separately, then check whether the answers changed.
 
-## Из экспериментов
+## Experiments
 
-- **[Откуда у Qwen4 взялись 1 000 токенов в секунду](https://t.me/niksan_dev/66)** — столько вышло при замене одной строки в готовом файле. При написании кода с нуля получилось 342.
-- **[Пять квантов Muse на 19 длинных диалогах](https://t.me/niksan_dev/74)** — IQ3_S, Q6 и Q8 дали по 16 правильных ответов. Даже ошибки совпали.
-- **[3D-модели по фото на домашнем ПК](https://www.youtube.com/watch?v=DCVUPdrX6kE)** — в видео сравниваю, что получилось у Pixal3D и TRELLIS.2 на одних и тех же 26 снимках.
+A few of my write-ups and videos in Russian.
 
-По работе со мной можно связаться [на сайте NikSan](https://niksan.ru/contacts/).
+- **[How Qwen4 hit 1,000 tokens per second](https://t.me/niksan_dev/66)** on a one-line edit. Writing code from scratch on the same GPU, it reached 342 tokens per second.
+- **[Five Muse quantizations on 19 long conversations](https://t.me/niksan_dev/74)**. IQ3_S, Q6 and Q8 each got 16 answers right and missed the same three.
+- **[Turning photos into 3D models on a home PC](https://www.youtube.com/watch?v=DCVUPdrX6kE)**. I ran the same 26 photos through Pixal3D and TRELLIS.2 and put the results side by side.
+
+For work inquiries, [get in touch through NikSan](https://niksan.ru/contacts/).
