@@ -1,6 +1,7 @@
 ![Александр Никулин · NikSan · Локальные LLM, CUDA и веб-разработка](assets/terminal.svg)
 
 <p align="center">
+  <strong><a href="https://github.com/niksan/Gagarin">Gagarin (закрытый)</a></strong> &nbsp; · &nbsp;
   <strong><a href="https://niksan.ru/">niksan.ru</a></strong> &nbsp; · &nbsp;
   <strong><a href="https://t.me/niksan_dev">Telegram · саня_пишет</a></strong> &nbsp; · &nbsp;
   <strong><a href="https://www.youtube.com/@niksan_ru">YouTube</a></strong> &nbsp; · &nbsp;
@@ -9,7 +10,7 @@
 
 Привет, я Саня. Делаю [веб-сервисы, ботов и интеграции](https://niksan.ru/portfolio/). А ещё мне интересно, сколько можно выжать из одной **RTX 3090 с 24 ГБ памяти**, если разобраться, куда уходит время на каждом токене.
 
-## Gagarin
+## [Gagarin ↗](https://github.com/niksan/Gagarin)
 
 Разрабатываю движок для локального запуска языковых моделей. На своей 3090 уже запускаю через него Qwen4, Muse Glimmer 1.5 и Mistral 5 NemoChonk Nano.
 
