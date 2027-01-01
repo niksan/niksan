@@ -1,4 +1,4 @@
-![Aleksandr Nikulin · NikSan · Local LLMs, CUDA and web development](assets/header-en.svg)
+![Aleksandr Nikulin · NikSan · Local LLMs, CUDA and web development](assets/terminal-en.svg)
 
 <p align="center">
   <strong><a href="https://niksan.ru/">niksan.ru</a></strong> &nbsp; · &nbsp;
@@ -9,11 +9,13 @@
 
 Hi, I’m Aleksandr. I build [web apps, bots and integrations](https://niksan.ru/portfolio/). I also like finding out how far I can push a single **RTX 3090 with 24 GB of VRAM** by tracing where the time goes for each token.
 
-## My work on Strata
+## Gagarin
 
-I work on local inference for Qwen4 and Muse Glimmer 1.5 in [my fork of Strata](https://github.com/niksan/Strata). I added a token cache for long documents. When you change your question about the same document, the engine can skip tokenizing the document again.
+I’m building **Gagarin**, an engine for running language models locally. I use it to run Qwen4, Muse Glimmer 1.5 and Mistral 5 NemoChonk Nano on my RTX 3090.
 
-I test changes on Python problems and long conversations from LongBench v2. I measure time to first token and generation speed separately, then check the answers. [Methodology and results →](https://github.com/niksan/Strata/blob/main/docs/muse-3090/benchmarks.md)
+I added a token cache for Muse. You can ask ten questions about a long document and the engine only has to tokenize the document once.
+
+I test changes on Python problems and long conversations from LongBench v2. I measure time to first token and generation speed separately, then check the answers.
 
 ## Experiments in Russian
 
